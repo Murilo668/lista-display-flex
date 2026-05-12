@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+}
+
+.img-1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #d9d9d9;
+    height: 270px;
+}
+
+.img-1 img {
+    height: 75%;
+}
+
+.img-2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fff5d0;
+    height: 270px;
+}
+
+.img-2 img {
+    height: 75%;
+}
+
+.img-3 {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #d0eeff;
+    height: 270px;
+}
+
+.img-3 img {
+    height: 75%;
+}
+
+.img-4 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: #ffd0f2;
+    height: 750px;
+}
+
+.img-4 img {
+    height: 27%;
+}
+
+
+@media (max-width: 769px) {
+    .img-1 img {
+        height: 150px;
+    }
+
+    .img-2 img {
+        height: 150px;
+    }
+
+    .img-3 img {
+        height: 150px;
+    }
+
+    .img-4 img {
+        height: 150px;
+    }
+}
+
+@media (max-width: 426px) {
+    .img-1 img {
+        height: 29%;
+    }
+
+    .img-2 img {
+        height: 29%;
+    }
+
+    .img-3 img {
+        height: 29%;
+    }
+
+    .img-4 img {
+        height: 80px;
+    }
+}
+
+@media (max-width: 321px) {
+    .img-1 img {
+        height: 50px;
+    }
+
+    .img-2 img {
+        height: 50px;
+    }
+
+    .img-3 img {
+        height: 50px;
+    }
+
+    .img-4 img {
+        height: 50px;
+    }
+}

@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}.textos{
+    display: flex;
+    flex-direction: column;
+    gap: 55px;
+    align-items: center;
+}
+.texto-1{
+    border-radius: 5px;
+    height: 209px;
+    width: 811px;
+    background-color: #D9D9D9;
+    border: 3px solid black;
+    text-align: center;
+}
+.texto-2{
+    border-radius: 5px;
+    height: 209px;
+    width: 811px;
+    background-color: #6B1C9B;
+    border: 3px solid black;
+    text-align: center;
+}
+.texto-3{
+    border-radius: 96px;
+    height: 209px;
+    width: 811px;
+    background-color: #6B1C9B;
+    border: 3px solid black;
+    background-image: url(../img/calopsita.png);
+    text-align: center;
+}
+@media (max-width: 480px){
+
+    .texto-1{
+        max-width: 100%;
+    }
+
+    .texto-2{
+        max-width: 100%;
+    }
+
+    .texto-3{
+        max-width: 100%;
+    }
+
+}

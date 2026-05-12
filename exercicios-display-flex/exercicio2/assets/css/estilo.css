@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+div{
+    display: flex;
+}
+section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+    justify-content: center;
+}
+img{
+    height: 417px;
+    width: 544px;
+}
+div{
+    display: flex;
+    gap: 150px;
+}
+p{
+    padding: 50px;
+    font-size: 36px;
+}
+h1{
+    font-size: 96px;
+    color: red;
+}
+h3{
+    font-size: 48px;
+    color: blue;
+    padding: 50px;
+}
+@media(max-width: 426px){
+    div{
+        display: flex;
+        flex-direction: column;
+    }
+    img{
+        height: 260px;
+        width: 80%;
+        justify-content: center;
+        padding: 20px;
+    }
+    p{
+        text-align: center;
+        justify-content: center;
+    }
+    h1{
+        text-align: center;
+        justify-content: center;
+    }
+    h3{
+        text-align: center;
+        justify-content: center;
+    }
+
+}

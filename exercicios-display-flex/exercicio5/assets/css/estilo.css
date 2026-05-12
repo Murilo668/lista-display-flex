@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+}
+
+section {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 100%;
+}
+ 
+.bloco-preto {
+    background-color: black;
+    width: 100%;
+    height: 20%;
+    /* justify-self: right; */
+}
+
+.bloco-vermelho {
+    background-color: red;
+    width: 35%;
+    height: 100%;
+    /* justify-self: left; */
+}
+
+.bloco-texto {
+    display: flex;
+    flex-direction: column;
+    width: 65%;
+}
+
+.textos {
+    text-transform: uppercase;
+}
+
+h1 {
+    font-weight: 400;
+    font-size: 25px;
+    margin: 20px;
+}
+
+h2 {
+    font-weight: 400;
+    font-size: 45px;
+    margin: 20px;
+}
+
+h3 {
+    font-weight: 400;
+    font-size: 45px;
+    margin: 20px;
+    text-align: center;
+    color: red;
+}
+
+h4 {
+    font-weight: 400;
+    font-size: 65px;
+    margin: 20px;
+    text-align: center;
+    color: blue;
+}
+
+h5 {
+    font-weight: 400;
+    font-size: 25px;
+    margin: 20px;
+    background-color: #71DF14;
+    border: solid 6px black;
+    text-align: center;
+    border-radius: 61px;
+    width: 70%;
+    padding: 10px 0px;
+}
+
+.botao {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+@media (max-width: 769px) {
+    h1 {
+        font-size: 15px;
+    }
+
+    h2 {
+        font-size: 35px;
+    }
+
+    h3 {
+        font-size: 35px;
+    }
+
+    h4 {
+        font-size: 55px;
+    }
+
+    h5 {
+        font-size: 15px;
+        border: solid 5px black;
+        width: 65%;
+    }
+
+}
+
+@media (max-width: 426px) {
+    h1 {
+        font-size: 15px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    h4 {
+        font-size: 30px;
+    }
+
+    h5 {
+        font-size: 15px;
+        border: solid 3px black;
+        width: 65%;
+    }
+
+}

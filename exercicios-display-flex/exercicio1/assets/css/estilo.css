@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+body{
+     font-family: Inter;
+}
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: blue;
+    height: 149px;
+    color: white;
+    font-size: 50px;
+}
+img{
+    height: 465px;
+}
+main{
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 70px;
+}
+p{
+    max-width: 1000px;
+    padding: 20px;
+}
+
+@media(max-width: 426px){
+    img{
+        height: 374px;
+    }
+}

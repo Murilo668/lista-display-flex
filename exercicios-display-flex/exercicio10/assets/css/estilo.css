@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: white;
+}
+
+.img{
+    width: 95%;
+    height: 95%;
+    background-image: url(../img/dog-fofo.avif);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.linha-1,
+.linha-2{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+}
+
+.linha-1{
+    top: 120px;
+}
+
+.linha-2{
+    bottom: 120px;
+}
+
+.amarelo-1,
+.amarelo-2{
+    background-color: yellow;
+    width: 65%;
+    height: 80px;
+    border-top: 15px white solid;
+    border-bottom: 15px white solid;
+}
+
+.amarelo-1 {
+    border-right: 15px white solid;
+}
+
+.amarelo-2 {
+    border-left: 15px white solid;
+}
+
+.preto-1,
+.preto-2{
+    background-color: black;
+    width: 35%;
+    height: 80px;
+    border-top: 15px white solid;
+    border-bottom: 15px white solid;
+}
